@@ -1,0 +1,27 @@
+{
+  "name": "ホシュウリスト｜補習・再テストの管理",
+  "short_name": "ホシュウリスト",
+  "description": "テストごとに得点を貼りつけ（名簿順・番号つきどちらでも）、合格ライン（点・％）を決めると対象者を自動で抽出。範囲・補習の日時と場所（複数回）を登録し、一人ずつの「お知らせ」票（範囲・日時・持ち物・保護者確認欄）を印刷。補習の出席、再テストの",
+  "id": "/hoshuu-list/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
